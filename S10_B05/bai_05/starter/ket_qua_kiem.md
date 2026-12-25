@@ -1,10 +1,10 @@
 # Phiếu kết quả kiểm
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Lê Hoàng Anh Khiêm
+Lớp: CNTT2
 Trình duyệt và phiên bản (chrome://version hoặc edge://version): Google Chrome 159.0.8154.113
 
-| Việc kiểm | Kết quả bạn thấy |
+| Việc kiểm | Kết quả em thấy |
 |---|---|
 | `python kiem_tra.py 5` (số mục đạt) | 81/81 mục đạt |
 | Trình kiểm W3C, tệp `index.html` (số lỗi, số cảnh báo) | 0 lỗi, 0 cảnh báo |
